@@ -1,1 +1,1 @@
-Welcome to the nuxified wiki!
+This is the landing page for Nuxified, a personal selfbot project that I actively use (in case you couldn't already tell), and made open source for my friends (and others) to use freely, safely.

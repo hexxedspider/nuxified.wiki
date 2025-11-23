@@ -13,4 +13,12 @@ This is the entire brand of the script, and is where you put your user token to 
 This is how the ai responder works (which this was *originally* built for, but differently- extra notes on that later), but it isn't crucial and not needed. You can do this by going to [OpenRouter](https://www.openrouter.ai), creating an account, going to "keys", "Create API Key" (name this whatever), and pasting that into the section.
 
 ### STEAM_API_KEY (OPTIONAL):
-ill write this later, it's 7:08 am and i haven't slept.
+This is for the steam profile command, you get the API key [here](https://steamcommunity.com/dev/apikey). Note that this might take a couple minutes before it gives you the key.
+
+### SPOTIFY_CLIENT_ID // SPOTIFY_CLIENT_SECRET (OPTIONAL):
+These are for the Spotify commands, which you can grab the client id and secret [here](https://developer.spotify.com/dashboard).
+
+Note: you can just add "http://127.0.0.1:26435/callback" for the Redirect URIs.
+
+### XBOX_API_KEY (OPTIONAL, NOTE):
+This is for the Xbox commands (which I still haven't currently finished testing as of writing this), and you can get the API [here](https://xbl.io/console?), however do note that it requires a working phone number to sign up, along with access to a Microsoft account. Due to privacy reasons, I added the "NOTE" next to optional in the header.

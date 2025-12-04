@@ -22,3 +22,5 @@ Note: you can just add "http://127.0.0.1:26435/callback" for the Redirect URIs.
 
 ### XBOX_API_KEY (OPTIONAL, NOTE):
 This is for the Xbox commands (which I still haven't currently finished testing as of writing this), and you can get the API [here](https://xbl.io/console?), however do note that it requires a working phone number to sign up, along with access to a Microsoft account. Due to privacy reasons, I added the "NOTE" next to optional in the header.
+
+UNTESTED: If you want to use the Xbox commands, then you can try using [this website](https://www.smscodeonline.com/) for the verification. I have this marked as untested, since I haven't tried signing up using the numbers on the website. The website linked is endorsed by [FMHY](https://fmhy.net/storage#sms-verification-sites).
